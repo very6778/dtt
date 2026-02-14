@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# Training artifacts
+runs/
+*.log
+*.jsonl
+
+# Large/binary data (keep locally, do not commit)
+checkpoints/*.ckpt
+student_init/*.pt
+student_init/*.pth
+data/train_mix/*
+data/eval_mix/*
+!data/train_mix/.gitkeep
+!data/eval_mix/.gitkeep
